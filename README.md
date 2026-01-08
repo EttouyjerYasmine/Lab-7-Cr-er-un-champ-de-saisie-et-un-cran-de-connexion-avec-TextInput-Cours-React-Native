@@ -1,50 +1,164 @@
-# Welcome to your Expo app 👋
+# TP - Application React Native avec Expo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Description du Projet
 
-## Get started
+Cette application React Native démontre la création d'une interface utilisateur complète avec plusieurs composants réutilisables. L'application inclut un système de connexion, un écran d'accueil avec formulaire, ainsi qu'un en-tête et un pied de page personnalisés.
 
-1. Install dependencies
+## ✨ Fonctionnalités
 
+- **En-tête (AppHeader)** : Titre de l'application avec design personnalisé
+- **Formulaire de connexion (LoginScreen)** : Champs email et mot de passe avec validation
+- **Écran d'accueil (WelcomeScreen)** : Message de bienvenue avec champ de saisie pour le prénom
+- **Pied de page (AppFooter)** : Informations de copyright et droits réservés
+- **Design cohérent** : Palette de couleurs unifiée (#333333 / #EDEFEE)
+
+## 🏗️ Structure des Fichiers
+
+```
+Lab7/
+├── app/
+│   └── (tabs)/
+│       └── index.js              # Point d'entrée principal
+└── components/
+    └── ui/
+        ├── AppHeader.js          # Composant d'en-tête
+        ├── AppFooter.js          # Composant de pied de page
+        ├── LoginScreen.js        # Écran de connexion
+        └── WelcomeScreen.js      # Écran d'accueil avec formulaire
+```
+
+## 📦 Technologies Utilisées
+
+- **React Native** : Framework pour applications mobiles
+- **Expo** : Plateforme de développement React Native
+- **React Navigation** : Navigation entre les écrans
+- **React Hooks** : Gestion d'état avec useState
+
+## 🚀 Installation et Exécution
+
+### Prérequis
+- Node.js (version 14 ou supérieure)
+- npm ou yarn
+- Expo CLI
+
+### Étapes d'installation
+
+1. **Cloner le projet** (si applicable)
    ```bash
-   npm install
+   git clone <url-du-projet>
+   cd Lab7
    ```
 
-2. Start the app
+2. **Installer les dépendances**
+   ```bash
+   npm install
+   # ou
+   yarn install
+   ```
 
+3. **Démarrer l'application**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Tester l'application**
+   - Scanner le QR code avec l'application Expo Go (sur mobile)
+   - Ou utiliser un émulateur iOS/Android
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📝 Composants Développés
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+### 1. AppHeader
+```jsx
+// En-tête fixe avec titre de l'application
+// Styles : fond sombre, texte clair, bordure inférieure
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. LoginScreen
+```jsx
+// Formulaire de connexion avec :
+// - Champ email
+// - Champ mot de passe (masqué)
+// - Bouton de validation
+// - Gestion d'état avec useState
+// - Alertes de confirmation
+```
 
-## Learn more
+### 3. WelcomeScreen
+```jsx
+// Écran d'accueil avec :
+// - Message de bienvenue
+// - Instructions
+// - Champ de saisie pour le prénom
+// - Gestion d'état avec useState
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+### 4. AppFooter
+```jsx
+// Pied de page fixe avec :
+// - Copyright
+// - Mention des droits réservés
+// - Styles cohérents avec l'en-tête
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🎨 Palette de Couleurs
 
-## Join the community
+| Couleur | Code | Utilisation |
+|---------|------|-------------|
+| Fond principal | #333333 | Arrière-plan des écrans |
+| Texte principal | #EDEFEE | Titres et textes |
+| Bordure | #EDEFEE | Bordures des champs |
+| Fond des inputs | #FFFFFF | Champs de saisie |
+| Texte des inputs | #000000 | Texte saisi |
+| Texte secondaire | #999999 | Placeholders, sous-titres |
 
-Join our community of developers creating universal apps.
+## 🔧 Gestion d'État
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+L'application utilise les hooks React pour gérer l'état local :
+
+1. **LoginScreen** :
+   ```javascript
+   const [email, setEmail] = useState('');
+   const [password, setPassword] = useState('');
+   ```
+
+2. **WelcomeScreen** :
+   ```javascript
+   const [firstName, onChangeFirstName] = useState('');
+   ```
+
+## 📱 Compatibilité
+
+- **iOS** : Compatible avec iOS 11.0+
+- **Android** : Compatible avec Android 5.0+
+- **Web** : Fonctionne également en version web
+
+## 🧪 Tests
+
+Pour tester l'application :
+1. Lancez l'application avec `npx expo start`
+2. Testez le formulaire de connexion
+3. Vérifiez que le champ de prénom garde bien l'état
+4. Assurez-vous que le défilement fonctionne sur WelcomeScreen
+
+## 🔄 Améliorations Possibles
+
+1. **Validation avancée** : Ajouter une validation plus poussée des emails/mots de passe
+2. **Navigation** : Implémenter une navigation complète entre différents écrans
+3. **Persistance** : Sauvegarder les données localement
+4. **Thèmes** : Ajouter le support des thèmes clair/sombre
+5. **Internationalisation** : Ajouter le support multi-langues
+
+## 📚 Ressources
+
+- [Documentation React Native](https://reactnative.dev/docs/getting-started)
+- [Documentation Expo](https://docs.expo.dev/)
+- [React Navigation](https://reactnavigation.org/)
+- [React Hooks](https://fr.reactjs.org/docs/hooks-intro.html)
+
+## 👥 Auteurs
+
+- Développé dans le cadre d'un TP React Native/Expo
+
+## 📄 Licence
+
+Ce projet est créé à des fins éducatives dans le cadre d'un travail pratique.
