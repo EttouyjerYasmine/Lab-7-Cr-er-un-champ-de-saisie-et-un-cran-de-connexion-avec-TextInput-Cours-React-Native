@@ -148,16 +148,20 @@ Pour tester l'application :
 4. **Thèmes** : Ajouter le support des thèmes clair/sombre
 5. **Internationalisation** : Ajouter le support multi-langues
 
-## 📚 Ressources
+## 📚 Démonstration 
 
-- [Documentation React Native](https://reactnative.dev/docs/getting-started)
-- [Documentation Expo](https://docs.expo.dev/)
-- [React Navigation](https://reactnavigation.org/)
-- [React Hooks](https://fr.reactjs.org/docs/hooks-intro.html)
+<img width="1918" height="951" alt="Lab7 1" src="https://github.com/user-attachments/assets/1c71a192-50e7-461b-96ec-485a853a783d" />
+
+
+<img width="959" height="470" alt="Lab7 2" src="https://github.com/user-attachments/assets/0d59a9a2-a306-4d2b-9906-4db9e17a73dd" />
 
 ## 👥 Auteurs
 
-- Développé dans le cadre d'un TP React Native/Expo
+Réalisé par : Ettouyjer Yasmine
+
+Encadré par : Pr.Mohamed Lechgar.
+
+Date : le 08-01-2026
 
 ## 📄 Licence
 
